@@ -1,0 +1,5 @@
+[Sensors] → [ESP32] → [MQTT] → [Edge Gateway (RPi)]
+                             ↓
+                   [AI Model: Yield Prediction]
+                             ↓
+                   [Dashboard: Yield Forecast]

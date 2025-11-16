@@ -1,0 +1,7 @@
+pycache
+*.pyc
+*.h5
+*.tflite
+*.pkl
+data/
+*.zip
